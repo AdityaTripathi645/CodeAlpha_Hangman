@@ -1,0 +1,12 @@
+Hi Team,
+
+Please reach out to john.doe@example.com for any project queries.
+For billing issues, contact billing@company.co.in or the backup address
+billing.support@company.co.in.
+
+You can also CC support@testmail.org if it's urgent.
+
+Note: Not-an-email-address should be ignored, and so should text@nofulldomain.
+
+Thanks,
+Admin (admin123@sample-domain.net)
